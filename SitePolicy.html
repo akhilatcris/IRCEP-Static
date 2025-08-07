@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]><html class="lt-ie9 lt-ie8 lt-ie7" lang="en" dir="ltr"><![endif]-->
+<!--[if IE 7]><html class="lt-ie9 lt-ie8" lang="en" dir="ltr"><![endif]-->
+<!--[if IE 8]><html class="lt-ie9" lang="en" dir="ltr"><![endif]-->
+<!--[if gt IE 8]><!-->
+<html lang="en" dir="ltr">
+<!--<![endif]-->
+<head>
+<meta charset="utf-8" />
+<!-- <link rel="shortcut icon" href="sites/upload_files/npi/files/favicon_0.ico" type="image/vnd.microsoft.icon" /> -->
+<!-- Favicon -->
+<link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+
+<title>Indian Railways Civil Engineering Portal</title>
+<style>
+@import url("modules/system/system.base.css?obl4gg");
+
+@import url("modules/system/system.menus.css?obl4gg");
+
+@import url("modules/system/system.messages.css?obl4gg");
+</style>
+<style>
+@import url("misc/ui/jquery.ui.core.css?obl4gg");
+
+@import url("misc/ui/jquery.ui.theme.css?obl4gg");
+
+@import url("misc/ui/jquery.ui.button.css?obl4gg");
+
+@import url("misc/ui/jquery.ui.resizable.css?obl4gg");
+
+@import url("misc/ui/jquery.ui.dialog.css?obl4gg");
+</style>
+<style>
+@import url("sites/all/modules/contributed/panels/plugins/layouts/threecol_25_50_25/threecol_25_50_25.css?obl4gg");
+
+@import url("sites/all/modules/contributed/panels/plugins/layouts/onecol/onecol.css?obl4gg");
+
+@import url("sites/all/modules/contributed/flexslider/assets/css/flexslider_img.css?obl4gg");
+
+@import url("sites/all/libraries/flexslider/flexslider.css?obl4gg");
+</style>
+<style media="screen">
+@import url("sites/all/themes/adaptivetheme/at_core/css/at.layout.css?obl4gg");
+
+@import url("sites/all/themes/adaptivetheme/npi_adaptive/css/global.custom.responsive.css?obl4gg");
+
+@import url("sites/all/themes/adaptivetheme/npi_adaptive/css/global.base.css?obl4gg");
+
+@import url("sites/all/themes/adaptivetheme/npi_adaptive/css/global.styles.css?obl4gg");
+</style>
+<style media="print">
+@import url("sites/all/themes/adaptivetheme/npi_adaptive/css/print.css?obl4gg");
+</style>
+<style media="screen">
+@import url("sites/upload_files/npi/files/adaptivetheme/npi_adaptive_files/npi_adaptive.default.layout.css?obl4gg");
+</style>
+<style>
+.white-marquee {
+	font-size: 20px;
+	color: white;
+}
+
+.search_section {
+	width: 25%;
+}
+
+.marquee_section {
+	width: 73%;
+	float: right;
+	line-height: 64px;
+	height: 65px;
+}
+
+.search_button {
+	width: 30px;
+	height: 39px;
+	border: 0;
+	border-radius: 1px;
+	background: #EE8A21 url('images/search.png') no-repeat center;
+	outline: none;
+	cursor: pointer;
+}
+
+.search_form {
+	float: left;
+	width: 100%;
+}
+</style>
+<link rel="stylesheet" type="text/css" href="misc/akhilcss.css">
+<link href="sites/all/themes/adaptivetheme/npi_adaptive/css/override.css" rel="alternate stylesheet" type="text/css" media="screen"
+	title="change" />
+<!-- <script src="sites/all/modules/contributed/jquery_update/replace/jquery/1.5/jquery.min.js?v=1.5.2"></script> -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+<script src="misc/jquery.once.js?v=1.2"></script>
+<script src="misc/drupal.js?obl4gg"></script>
+
+
+
+
+<script>
+	
+</script>
+<script>
+	var base_url = "https://ircep.gov.in";
+	var themePath = "";
+	var modulePath = "";
+</script>
+
+<script src="sites/all/libraries/flexslider/jquery.flexslider-min.js?obl4gg"></script>
+<script src="sites/all/modules/contributed/flexslider_views_slideshow/js/flexslider_views_slideshow.js?obl4gg"></script>
+<script src="sites/all/themes/adaptivetheme/npi_adaptive/scripts/jquery.min.js?obl4gg"></script>
+<script src="sites/all/themes/adaptivetheme/npi_adaptive/scripts/custom.js?obl4gg"></script>
+<script src="scripts/moment.min.js"></script>
+<script>
+	jQuery.extend(Drupal.settings, {
+		"basePath" : "\/",
+		"pathPrefix" : "",
+		"ajaxPageState" : {
+			"theme" : "npi_adaptive",
+			"theme_token" : "QIA0c7WEz64gAVPaN8TN1k3iM31hUMnDhty4WT9KrqY",
+			"jquery_version" : "1.5",
+			"js" : {
+				"sites\/all\/modules\/contributed\/jquery_update\/replace\/jquery\/1.5\/jquery.min.js" : 1,
+				"misc\/jquery.once.js" : 1,
+				"misc\/drupal.js" : 1,
+				"misc\/ui\/jquery.ui.core.min.js" : 1,
+				"misc\/ui\/jquery.ui.widget.min.js" : 1,
+				"misc\/ui\/jquery.ui.button.min.js" : 1,
+				"misc\/ui\/jquery.ui.mouse.min.js" : 1,
+				"misc\/ui\/jquery.ui.draggable.min.js" : 1,
+				"misc\/ui\/jquery.ui.position.min.js" : 1,
+				"misc\/ui\/jquery.ui.resizable.min.js" : 1,
+				"misc\/ui\/jquery.ui.dialog.min.js" : 1,
+				"sites\/all\/modules\/contributed\/views\/js\/jquery.ui.dialog.patch.js" : 1,
+				"sites\/all\/modules\/contributed\/jquery_update\/replace\/ui\/external\/jquery.cookie.js" : 1,
+				"sites\/all\/modules\/contributed\/jquery_update\/replace\/misc\/jquery.form.min.js" : 1,
+				"sites\/all\/modules\/contributed\/views_slideshow\/js\/views_slideshow.js" : 1,
+				"misc\/ajax.js" : 1,
+				"sites\/all\/modules\/contributed\/jquery_update\/js\/jquery_update.js" : 1,
+				"sites\/all\/modules\/contributed\/admin_menu\/admin_devel\/admin_devel.js" : 1,
+				"sites\/all\/modules\/customs\/hb_documents\/hb_documents.js" : 1,
+				"sites\/all\/modules\/customs\/hb_forms\/hb_forms.js" : 1,
+				"sites\/all\/modules\/customs\/hb_schemes\/hb_schemes.js" : 1,
+				"sites\/all\/modules\/customs\/hb_services\/hb_services.js" : 1,
+				"sites\/all\/modules\/customs\/webform_email_reply\/script.js" : 1,
+				"misc\/progress.js" : 1,
+				"sites\/all\/modules\/contributed\/event_calendar\/event_popup\/js\/event_popup.js" : 1,
+				"sites\/all\/modules\/contributed\/event_calendar\/event_popup\/js\/event_popup_validate.js" : 1,
+				"0" : 1,
+				"1" : 1,
+				"sites\/all\/modules\/customs\/npi_security\/script.js" : 1,
+				"sites\/all\/modules\/contributed\/views\/js\/base.js" : 1,
+				"sites\/all\/modules\/contributed\/views\/js\/ajax_view.js" : 1,
+				"sites\/all\/libraries\/flexslider\/jquery.flexslider-min.js" : 1,
+				"sites\/all\/modules\/contributed\/flexslider_views_slideshow\/js\/flexslider_views_slideshow.js" : 1,
+				"sites\/all\/themes\/adaptivetheme\/npi_adaptive\/scripts\/jquery.min.js" : 1,
+				"sites\/all\/themes\/adaptivetheme\/npi_adaptive\/scripts\/custom.js" : 1
+			},
+			"css" : {
+				"modules\/system\/system.base.css" : 1,
+				"modules\/system\/system.menus.css" : 1,
+				"modules\/system\/system.messages.css" : 1,
+				"misc\/ui\/jquery.ui.core.css" : 1,
+				"misc\/ui\/jquery.ui.theme.css" : 1,
+				"misc\/ui\/jquery.ui.button.css" : 1,
+				"misc\/ui\/jquery.ui.resizable.css" : 1,
+				"misc\/ui\/jquery.ui.dialog.css" : 1,
+				"sites\/all\/modules\/contributed\/views_slideshow\/views_slideshow.css" : 1,
+				"sites\/all\/modules\/contributed\/calendar\/css\/calendar_multiday.css" : 1,
+				"sites\/all\/modules\/contributed\/date\/date_api\/date.css" : 1,
+				"sites\/all\/modules\/contributed\/date\/date_popup\/themes\/datepicker.1.7.css" : 1,
+				"sites\/all\/modules\/contributed\/date\/date_repeat_field\/date_repeat_field.css" : 1,
+				"modules\/field\/theme\/field.css" : 1,
+				"sites\/all\/modules\/contributed\/logintoboggan\/logintoboggan.css" : 1,
+				"modules\/node\/node.css" : 1,
+				"modules\/search\/search.css" : 1,
+				"modules\/user\/user.css" : 1,
+				"sites\/all\/modules\/contributed\/views\/css\/views.css" : 1,
+				"sites\/all\/modules\/contributed\/ctools\/css\/ctools.css" : 1,
+				"sites\/all\/modules\/contributed\/event_calendar\/event_popup\/css\/event_popup.css" : 1,
+				"sites\/all\/modules\/contributed\/panels\/css\/panels.css" : 1,
+				"sites\/all\/modules\/contributed\/panels\/plugins\/layouts\/threecol_25_50_25\/threecol_25_50_25.css" : 1,
+				"sites\/all\/modules\/contributed\/panels\/plugins\/layouts\/onecol\/onecol.css" : 1,
+				"sites\/all\/modules\/contributed\/flexslider\/assets\/css\/flexslider_img.css" : 1,
+				"sites\/all\/libraries\/flexslider\/flexslider.css" : 1,
+				"sites\/all\/themes\/adaptivetheme\/at_core\/css\/at.layout.css" : 1,
+				"sites\/all\/themes\/adaptivetheme\/npi_adaptive\/css\/global.custom.responsive.css" : 1,
+				"sites\/all\/themes\/adaptivetheme\/npi_adaptive\/css\/global.base.css" : 1,
+				"sites\/all\/themes\/adaptivetheme\/npi_adaptive\/css\/global.styles.css" : 1,
+				"sites\/all\/themes\/adaptivetheme\/npi_adaptive\/css\/print.css" : 1,
+				"public:\/\/adaptivetheme\/npi_adaptive_files\/npi_adaptive.default.layout.css" : 1
+			}
+		},
+		"encrypt_submissions" : {
+			"baseUrl" : "https:\/\/ircep.gov.in"
+		},
+		"event_popup" : {
+			"classes" : "",
+			"defaults" : "width:300;height:auto;position:[center,60]",
+			"selector" : "content",
+			"content_type" : "event_calendar",
+			"op" : false
+		},
+
+		"flexslider_views_slideshow" : {
+			"#flexslider_views_slideshow_main_home_main_slider-block" : {
+				"num_divs" : 6,
+				"id_prefix" : "#flexslider_views_slideshow_main_",
+				"vss_id" : "home_main_slider-block",
+				"namespace" : "flex-",
+				"selector" : ".slides \u003E li",
+				"easing" : "linear",
+				"direction" : "horizontal",
+				"reverse" : false,
+				"smoothHeight" : false,
+				"startAt" : 0,
+				"animationSpeed" : 600,
+				"initDelay" : 0,
+				"useCSS" : false,
+				"touch" : true,
+				"video" : false,
+				"keyboard" : true,
+				"multipleKeyboard" : false,
+				"mousewheel" : 0,
+				"controlsContainer" : ".flex-control-nav-container",
+				"sync" : "",
+				"asNavFor" : "",
+				"itemWidth" : 0,
+				"itemMargin" : 0,
+				"minItems" : 0,
+				"maxItems" : 0,
+				"move" : 0,
+				"animation" : "slide",
+				"slideshow" : true,
+				"slideshowSpeed" : 5000,
+				"directionNav" : true,
+				"controlNav" : true,
+				"prevText" : "",
+				"nextText" : "",
+				"pausePlay" : true,
+				"pauseText" : "",
+				"playText" : "",
+				"randomize" : true,
+				"thumbCaptions" : false,
+				"thumbCaptionsBoth" : false,
+				"animationLoop" : true,
+				"pauseOnAction" : true,
+				"pauseOnHover" : false,
+				"manualControls" : ""
+			}
+		}
+	});
+</script>
+<!--[if lt IE 9]>
+<script src="sites/all/themes/adaptivetheme/at_core/scripts/html5.js?obl4gg"></script>
+<![endif]-->
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript">
+	if (_getCookie("fontSize") != null) {
+		fontSize = _getCookie("fontSize");
+	} else {
+		fontSize = 100;
+	}
+</script>
+
+<!-- dwr Scripts -->
+<script type='text/javascript'>
+	//This variable is needed to be declared for Script Remoting
+	pathToDwrServlet = base_url + '/IRCEP/dwr';
+
+	//Following workaround used for dynamically loading script file using variable 'base_url'
+	//Include DWR Scripts ....
+	document.write('<scr' + 'ipt src="'+base_url+'/IRCEP/dwr/engine.js"></scr' + 'ipt>');
+	document.write('<scr' + 'ipt src="'+base_url+'/IRCEP/dwr/util.js"></scr' + 'ipt>');
+	document.write('<scr' + 'ipt src="'+base_url+'/IRCEP/dwr/interface/CommonDAO.js"></scr' + 'ipt>');
+</script>
+
+<!-- Page level Scripts -->
+<script type="text/javascript">
+	$(document).ready(function() {
+		var language = 'eng';
+		CommonDAO.getTMSSysMsg(language, function(data) {
+			dwr.util.setValue('white-marquee', data, {
+				escapeHtml : false
+			});
+
+		});
+	});
+</script>
+
+</head>
+<body
+	class="html not-front not-logged-in no-sidebars page-node page-node- page-node-1416719 node-type-tertiary-links i18n-en site-name-hidden atr-7.x-3.x atv-7.x-3.2 jquery-once-1-processed"
+	cz-shortcut-listen="true">
+	<div id="skip-link" class="nocontent">
+		<a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+	</div>
+	<!-- !Leaderboard Region -->
+	<header id="header" class="clearfix" role="banner">
+		<section class="top_head">
+			<div class="wrapper">
+				<div class="region region-header">
+					<div class="region-inner clearfix">
+						<div id="block-block-4" class="block block-block no-title">
+							<div class="block-inner clearfix">
+
+								<div class="block-content content">
+									<div class="tophead_left">
+										<a href="#main-content" class="skip_text">Skip to main content</a>
+									</div>
+									<div class="tophead_right">
+										<a href="index.html#main-content" class="loginlinks">Sign In</a>
+										<!-- <a
+											href="user/register" class="loginlinks">Register</a> -->
+										<span class="sizechanger"> <a id="text_resize_decrease" class="changer" href="javascript:;"
+											onclick="set_font_size('decrease')" title="Decrease font size" role="link">-A</a> <a id="text_resize_reset" class="changer"
+											onclick="set_font_size('')" href="javascript:;" title="Reset font size" role="link">A</a> <a id="text_resize_increase"
+											class="changer" onclick="set_font_size('increase')" href="javascript:;" title="Increase font size" role="link">+A</a>
+										</span> <span class="colorchanger"> <a href="javascript:void(0);" onclick="chooseStyle('none', 60);" role="link">A</a> <a
+											href="javascript:void(0);" class="blackbg" onclick="chooseStyle('change', 60);" role="link">A</a>
+										</span> <a target="_blank" href="hi/index.html" class="alink">हिन्दी</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="header_middle">
+			<div class="wrapper">
+				<div id="logo">
+					<a href="index.html"> <img src="images/ircep.png" alt="Ircep Portal" typeof="foaf:Image" class="site-logo">
+					</a>
+				</div>
+				<a class="mobileNav" href="javascript:;"><span></span><span></span><span></span></a>
+				<div id="logo2">
+					<a href="index.html"> <img src="images/ir-red.png" alt="Indian Railways" typeof="foaf:Image" class="site-logo">
+					</a>
+				</div>
+				<div id="menu-bar" class="nav clearfix">
+					<div id="block-panels-mini-main-menu" class="block block-panels-mini no-title menu-wrapper menu-bar-wrapper clearfix">
+
+						<div class="one-column at-panel panel-display clearfix" id="mini-panel-main_menu">
+							<div class="region region-one-main">
+								<div class="region-inner clearfix">
+									<div class="panel-pane pane-custom pane-8 no-title block">
+										<div class="block-inner clearfix">
+											<div class="block-content">
+
+												<nav style="float: right;">
+													<ul id="nav">
+														<li class="topics"><a href="https://ircep.gov.in/" class="topicsLink"> <img src="images/nav0.png" alt="About Us"> <span>Home</span></a></li>
+														<li class="topics"><a href="AboutUs.html" class="topicsLink"> <img src="images/nav1.png" alt="About Us"> <span>About
+																	Us</span></a></li>
+														<li class="how"><a href="Documents.html" class="howDiID"><img src="images/nav2.png" alt="Documents"><span>Documents</span></a></li>
+														<li class="how" id="submenuitem1" style="display: none;"><a href="PurchaseOrder.html" class="howDiID"><img src="images/nav3.png" alt="Documents"><span>Purchase Orders</span></a></li>
+														<li class="how" id="submenuitem2" style="display: none;"><a href="ConcreteSleeperPlant.html" class="howDiID"><img src="images/nav3.png" alt="Documents"><span>Concrete Sleeper Plants</span></a></li>
+														<li class="report" id="menuitem1"><a href="#" class="reportGroups"><img src="images/nav3.png" alt="Reports"><span>Reports</span></a>
+															<ul style="display: block;">
+																<li class="  "><span class="fa fa-users"></span><a href="PurchaseOrder.html">Purchase Orders</a></li>
+																<li><span class="fa fa-refresh"></span><a href="ConcreteSleeperPlant.html">Concrete Sleeper Plants</a></li>
+															</ul></li>
+														<li class="egov"><a href="NationalProjects.html" class="indGlance"><img src="images/nav4.png" alt="National Projects"><span>National
+																	Projects</span></a></li>
+														<li class="people"><a href="Contact.html" class="peopleGroups"><img src="images/nav5.png" alt="Contact Us"><span>Contact
+																	Us</span></a></li>
+													</ul>
+												</nav>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</div>
+
+			</div>
+		</section>
+		<section class="header_botton">
+			<div class="wrapper">
+				<div class="search_section">
+					<div class="searchform">
+						<div class="searchrow">
+							<div class="search_form">
+								<div class="region region-goi-search">
+									<div class="region-inner clearfix">
+										<div id="block-block-16" class="block block-block no-title">
+											<div class="block-inner clearfix">
+
+												<div class="block-content content">
+													<style type="text/css">
+#searchForm label {
+	display: none;
+}
+</style>
+
+													<form action="SearchResutls.html" id="searchForm" autocomplete="off">
+														<label for="search_key">Search</label> <input type="text" value="" maxlength="128" name="s" id="search_key" size="15"
+															placeholder="Search - Keyword, Phrase" class="form-text searchText ui-autocomplete-input" autocomplete="off" /> <input
+															type="submit" name="op" value="" id="edit-submit" alt="Submit" class="search_button" />
+														<div id="auto_suggesion"></div>
+													</form>
+
+
+
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+
+
+						</div>
+					</div>
+
+				</div>
+				<div class="marquee_section">
+					<div class="searchform">
+						<div class="searchrow" style="padding: 2px;">
+							<div>
+								<marquee>
+									<ul>
+										<li class="white-marquee"><span class="white-marquee" id="white-marquee"> Member users can logon to their respective
+												applications through this portal. ♦ &nbsp; </span></li>
+									</ul>
+								</marquee>
+							</div>
+
+
+
+						</div>
+					</div>
+
+				</div>
+		</section>
+	</header>
+
+
+
+	<div id="main" class="columns clearfix">
+		<main id="content-column" class="content-column" role="main"> <!-- !Breadcrumbs -->
+		<div class="bread_crumbs">
+			<div class='wrapper'>
+				<a href="/">Home</a>Website & App Policy
+			</div>
+		</div>
+
+		<div class="content-inner wrapper">
+			<!-- !Messages and Help -->
+			<div class="full_width_secction">
+
+				<h1 class="static_page_head">Website & App Policy</h1>
+				<!-- !Secondary Content Region -->
+
+				<section id="main-content">
+
+					<div class="static_content">
+						<!-- !Main Content -->
+						<div id="content" class="region">
+							<div id="block-system-main" class="block block-system no-title">
+
+								<article id="node-1416640" class="node node-tertiary-links article clearfix" about="/website-policy"
+									typeof="sioc:Item foaf:Document" role="article">
+
+
+
+									<div class="node-content">
+										<div class="field field-name-field-image field-type-image field-label-hidden view-mode-full">
+											<div class="field-items">
+												<figure class="clearfix field-item even">
+													<img typeof="foaf:Image" class="image-style-none" src="images/terms_of_use.png" width="100" height="100" alt="Terms of Use">
+												</figure>
+											</div>
+										</div>
+										<div class="field field-name-body field-type-text-with-summary field-label-hidden view-mode-full">
+											<div class="field-items">
+												<div class="field-item even" property="content:encoded">
+													<h2>Terms & Conditions</h2>
+
+													<p>
+														This Portal for Engineering Department of Indian Railways is developed and hosted by <a href="http://www.cris.org.in"
+															target="_BLANK" title="External site that opens in a new window ">Centre For Railway Information Systems (CRIS)<span
+															class="hidethis"> (External website that opens in a new window)</span>
+														</a> , on behalf of Ministry of Railways, Government of India.
+													</p>
+
+													<p>These terms and conditions shall be governed by and construed in accordance with the Indian Laws. Any dispute arising
+														under these terms and conditions shall be subject to the exclusive jurisdiction of the courts of India.</p>
+
+													<p>The information posted on this Portal could include hypertext links or pointers to information created and maintained by
+														non – Government/ Private organizations. Indian Railways is providing these links and pointers solely for the information and
+														convenience. When a user selects a link to an outside portal, the user leaves the ‘IRCEP‘ Portal and is subject to the privacy
+														and security policies of the owners/sponsors of the outside Portal/website.</p>
+													<p>Ministry of Railways does not guarantee that linked websites comply with Indian Government Web Guidelines.</p>
+
+													<p>
+														<strong>Access any part of the Portal;</strong>
+													</p>
+													<p>Print off one copy of any or all of the pages for his/her own personal reference.</p>
+													<p>
+														<strong>The user may not:</strong>
+													</p>
+													<p>Copy (whether by printing off on to paper, storing on disk, downloading or in any other way), distribute (including
+														distributing copies), broadcast, alter or tamper with in any way or otherwise use any material contained in the portal except
+														as set out under “The user may”. These restrictions apply in relation to all or part of the material on Portal;</p>
+													<p>Remove any copyright, other intellectual property notices contained in the original material from any material copied or
+														printed off from the portal;</p>
+													<p>Link to this Portal;</p>
+													<p>…..without the written consent</p>
+													<p>
+														<strong>If the user wishes to provide a hypertext or other link to this portal, please contact the website
+															administrator with details of:</strong> The URL(s) of the web page(s) from which the user is proposing to link to this portal, The
+														URL(s) of the web page(s) on this Portal to which the user is proposing to link Indian Railways has the sole discretion to
+														accept or reject such requests.
+													</p>
+													<hr>
+													<h2>Changes In Terms & Conditions</h2>
+													<p>Ministry of Railways may change the terms and conditions and disclaimer set out above from time to time. By browsing
+														this Portal the user accepts that he/she is bound by the current terms and conditions and disclaimer and so the user checks
+														these each time he/she revisits the Portal.</p>
+
+													<hr>
+
+
+													<h2>Privacy Policy</h2>
+													<p>This IRCEP does not automatically capture and specific personal information from you, (like name, phone number or email
+														address), that allows us to identify the end user individually.</p>
+													<p>If IRCEP Portal Website requests to provide personal information, it will be informed for the particular purposes for
+														which the information is gathered and adequate security measures will be taken to protect personal information.</p>
+													<p>We do not sell or share any personally identifiable information volunteered on the Railways System for Analysis of Track
+														Conditions (TMS) Portal site to any third party (public/ private). Any information provided to this portal will be protected
+														from loss, misuse, unauthorized access or disclosure, alteration, or destruction.</p>
+													<p>We gather certain information about the user, such as Internet protocol (IP) addresses, domain name, browser type,
+														operating system, the date and time for the visit and the pages visited. We make no attempt to link these addresses with the
+														identity of individuals visiting our site unless an attempt to damage the site has been detected.</p>
+													<hr>
+
+
+
+
+
+													<h2>Disclaimer</h2>
+													<p>Though all efforts have been made to ensure to accuracy and currency of the content on this Portal, the same should not
+														be construed as a statement of law or used for any legal purposes. CRIS accepts no responsibility in relation to the accuracy,
+														completeness, usefulness or otherwise, of the contents. Users are advised to verify/ check any information with the relevant
+														Government department(s) and /or other source(s), and obtain any appropriate professional advice before acting on the
+														information provided in the Portal.</p>
+													<p>In no event will the Indian Railways be liable for any expense, loss or damage including, without limitation, indirect
+														or consequential loss or damage, or any expense, loss or damage whatsoever arising from use, or loss of use, of data, arising
+														out of or in connection with the use of this portal.</p>
+													<p>Links to other websites that have been included on this portal are provided for Users are provided for User convenience
+														only. CRIS is not responsible for the contents or reliability of linked websites and does not necessarily endorse the view
+														expressed within them. We cannot guarantee the availability of such linked pages at the times.</p>
+													<p>Material featured on this portal may be reproduced free of charge after taking proper permission by sending a mail to
+														us. However, the material has to be reproduced accurately and not to be used in a deregulatory manner or in a misleading
+														context. Wherever the material is being published or issued to others, the source must be prominently acknowledged. However,
+														the permission to reproduce this material shall not extend to any material which is identified as being copyright of a third
+														party. Authorization to reproduce such material must be obtained from the departments/copyright holders concerned.</p>
+													<p>These terms and conditions shall be governed by and construed in accordance with the Indian Laws. Any dispute arising
+														under these terms and conditions shall be subject to the exclusive jurisdiction of the courts of India.</p>
+													<hr>
+
+												</div>
+											</div>
+										</div>
+									</div>
+
+
+
+									<span property="dc:title" content="Website Policy" class="rdf-meta element-hidden"></span>
+								</article>
+
+							</div>
+						</div>
+						<!-- !Feed Icons -->
+					</div>
+
+
+
+				</section>
+				<!-- /end #main-content -->
+
+				<!-- !Content Aside Region-->
+			</div>
+		</div>
+	</div>
+	<!-- /end .content-inner -->
+	</main>
+	<!-- /end #content-column -->
+
+	<!-- !Sidebar Regions -->
+
+	</div>
+	<!-- /end #columns -->
+
+	<!-- /end #columns -->
+
+	<!-- !Tertiary Content Region -->
+
+	<!-- !Footer -->
+	<footer id="footer" class="clearfix" role="contentinfo">
+
+		<section id="footertop">
+			<div class="wrapper">
+				<a class="mobilebtmNav" href="javascript:;"><div id="menutext">Menu</div>
+					<div class="spanoutetr">
+						<span></span><span></span><span></span>
+					</div></a>
+				<div class="region region-footer">
+					<div class="region-inner clearfix">
+						<div id="block-block-6" class="block block-block no-title">
+							<div class="block-inner clearfix">
+
+								<div class="block-content content" style="text-align: center;">
+									<ul>
+										<li><a title="Home " href="index.html" role="link">Home</a></li>
+										<li><a title="About Us" href="AboutUs.html" role="link">About Us</a></li>
+										<li><a title="Documents" href="Documents.html" role="link">Documents</a></li>
+										<li><a title="Purchase Orders" href="PurchaseOrder.html" role="link">Purchase Orders</a></li>
+										<li><a title="Concrete Sleeper Plants" href="ConcreteSleeperPlant.html" role="link">Concrete Sleeper Plants</a></li>
+										<li><a title="Nation Projects" href="NationalProjects.html" role="link">National Projects</a></li>
+										<li><a href="SitePolicy.html" role="link">Site Policy</a></li>
+										<li><a href="Contact.html" role="link">Contact Us</a></li>
+										<li><a href="SiteMap.html" role="link">Sitemap</a></li>
+
+
+
+
+
+
+									</ul>
+
+
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="fotter-bottom">
+			<div class="wrapper">
+				<div class="region region-content-aside">
+					<div class="region-inner clearfix">
+						<div id="block-block-7" class="block block-block no-title">
+							<div class="block-inner clearfix">
+
+								<div class="block-content content">
+									<div class="footer_col3">
+<!-- 
+										<a href="http://ircep.gov.in/TMSMobile" target="_blank" title="TMS Mobile Website"><img src="images/tms-mobile.png"
+											title="Mobile Site" alt="Mobile Site"></a>
+											-->
+										<a href="index.html#main-content" title="Member Login"><img
+											src="images/member-login.png" title="Member Login" alt="Member Login"></a>
+										<a href="https://india.gov.in/" title="India Portal"
+											target="_blank"><img src="images/india-portal.png" title="India Portal" alt="India Portal"></a> 
+										<!-- 
+											 <a
+											href="https://india.gov.in/" title="India Portal" target="_blank"><img style="width: 236px; height: 45px"
+											src="images/banner3.jpg" title="India Portal" alt="India Portal"></a>
+											 -->
+									</div>
+
+									<div class="footerLinks">
+
+
+										<ul>
+											<li class="first"><a href="/topics" role="link"><span>Useful Links</span></a>
+												<ul>
+													<li><a href="http://www.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">India Railway</a></li>
+													<li><a href="http://www.cr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">Central Railways</a></li>
+													<li><a href="http://www.er.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">Eastern Railways</a></li>
+													<li><a href="http://www.nr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">Northern Railways</a></li>
+													<li><a href="http://www.ner.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">North Eastern Railways</a></li>
+													<li><a href="http://www.nfr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">North Frontier Railway</a></li>
+													<li><a href="http://www.sr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">Southern Railway</a></li>
+													<li><a href="http://www.scr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">South Central Railway</a></li>
+													<li><a href="http://www.ser.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">South Eastern Railway</a></li>
+													<li><a href="http://www.wr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">Western Railway</a></li>
+													<li><a href="http://www.ecr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">East Central Railway</a></li>
+													<li><a href="http://www.eastcoastrail.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">East Coast Railway</a></li>
+													<li><a href="http://www.ncr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">North Central Railway</a></li>
+													<li><a href="http://www.nwr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">North Western Railway</a></li>
+													<li><a href="http://www.secr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">Southeast Central Railway</a></li>
+													<li><a href="http://www.swr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">South Western Railway</a></li>
+													<li><a href="http://www.wcr.indianrailways.gov.in/" role="link" target="_blank"
+														title="External site that opens in a new window ">West Central Railway</a></li>
+													<li><a href="http://www.indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,5,384" role="link" target="_blank"
+														title="External site that opens in a new window ">Federation of Railway Officers Association (FROA)</a></li>
+													<li><a href="http://www.irseoa.org.in/" role="link" target="_blank" title="External site that opens in a new window ">Indian
+															Railway Service of Engineers Officers' Association (IRSEOA)</a></li>
+													<li><a href="http://www.indianrail.gov.in/" role="link" target="_blank" title="External site that opens in a new window ">Indian
+															Railways Passenger Reservation Enquiry</a></li>
+
+
+
+
+
+
+												</ul></li>
+
+
+
+										</ul>
+
+
+
+
+									</div>
+
+
+
+								</div>
+							</div>
+						</div>
+						<div id="block-block-9" class="block block-block no-title">
+							<div class="block-inner clearfix">
+
+								<div class="block-content content">
+									<div class="lastupdated">
+										<a class="" href="http://www.cris.org.in/" target="_blank" title="External site that opens in a new window"><img
+											src="images/cris.png" alt="CRIS"></a>
+										<p>
+											This is the Civil Engineering Portal of Indian Railways, developed with an objective to enable a single window access to
+											information and services being provided by the Civil Engineering Department of IR. This Portal is developed and hosted by <a
+												href="http://www.cris.org.in" target="_blank" title="External site that opens in a new window">Centre for Railway
+												Information Systems (CRIS)</a>, <a href="http://www.indianrailways.gov.in/" target="_blank"
+												title="External site that opens in a new window">Ministry of Railways</a>, Government of India.
+										</p>
+										<div class="last-review">
+											Last reviewed and updated on
+											<script>
+												document.write(moment(new Date(document.lastModified)).format('DD MMM, YYYY'));
+											</script>
+											<span style="color: #131313;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>
+										</div>
+									</div>
+
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</footer>
+
+
+
+
+<script>
+function myFunction(x) {
+	  if (x.matches) { // If media query matches
+		  console.log("t");
+	    document.getElementById("submenuitem1").style.display = "block";
+	    document.getElementById("submenuitem2").style.display = "block";
+	    document.getElementById("menuitem1").style.display = "none";
+	  } else {
+		  console.log("f");
+		  document.getElementById("submenuitem1").style.display = "none";
+		    document.getElementById("submenuitem2").style.display = "none";
+		    document.getElementById("menuitem1").style.display = "block";
+	  }
+	}
+
+	var x = window.matchMedia("(max-width: 780px)")
+	myFunction(x) // Call listener function at run time
+	x.addListener(myFunction) // Attach listener function on state changes
+</script>
+
+</body>
+</html>
